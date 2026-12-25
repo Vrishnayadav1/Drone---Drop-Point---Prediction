@@ -16,7 +16,7 @@ The project considers different parameters such as:
 
 Watch the demonstration of the Drone Drop-Point Prediction system:
 
-"▶ Watch Project Demo" (Drone_Drop_Point_Demo.mp4)
+"▶ Watch Project Demo" (15fb70d5-2405-46c1-8b21-ad7ee8d6d01d.webm)
 
 🚀 Features
 
